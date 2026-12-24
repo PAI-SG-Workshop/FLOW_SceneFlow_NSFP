@@ -1,0 +1,44 @@
+{
+  "model": "w4_sflow_s782",
+  "group": "FLOW",
+  "stage": "S-train",
+  "metric": "chamfer_improvement",
+  "value": 0.2236042382657374,
+  "baseline": null,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.1
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-23 18:36:19",
+  "extra": {
+    "seed": 782,
+    "sequence": "KITTI tracking 0005, frames 0-99",
+    "item": "SceneFlow_Estimation",
+    "pairs": 10,
+    "iters": 1000,
+    "points": 8192,
+    "chamfer_ratio_per_pair": [
+      0.8126,
+      0.8504,
+      0.8059,
+      0.7412,
+      0.7655,
+      0.7765,
+      0.7327,
+      0.7634,
+      0.7763,
+      0.7395
+    ],
+    "chamfer_raw_mean": 0.6792,
+    "note": "loss.jsonl = mean over the pairs of the per-iteration Chamfer loss (run-time optimisation, NSFP)",
+    "peak_vram_gb": 0.86,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.36943969395756737,
+  "last10_loss": 0.30804238045215615,
+  "steps": 1000,
+  "gpu_h": 0.075,
+  "end": "2026-12-23 18:40:50"
+}

@@ -1,0 +1,11 @@
+pair 0->1: chamfer raw 0.902  ego-comp 0.406  with flow 0.334
+pair 10->11: chamfer raw 0.922  ego-comp 0.432  with flow 0.349
+pair 20->21: chamfer raw 0.859  ego-comp 0.425  with flow 0.351
+pair 30->31: chamfer raw 0.692  ego-comp 0.408  with flow 0.318
+pair 40->41: chamfer raw 0.678  ego-comp 0.429  with flow 0.342
+pair 50->51: chamfer raw 0.639  ego-comp 0.375  with flow 0.303
+pair 60->61: chamfer raw 0.566  ego-comp 0.393  with flow 0.297
+pair 70->71: chamfer raw 0.544  ego-comp 0.367  with flow 0.294
+pair 80->81: chamfer raw 0.496  ego-comp 0.351  with flow 0.267
+pair 90->91: chamfer raw 0.500  ego-comp 0.345  with flow 0.252
+RESULT w4_sflow_s780: chamfer_improvement=0.21101981205157383 status=ok 
